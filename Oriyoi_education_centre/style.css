@@ -1,0 +1,81 @@
+/* GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* HEADER */
+h2 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+/* FORM CONTAINER */
+form {
+    width: 320px;
+    margin: 60px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* INPUT FIELDS */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+input[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background: #2980b9;
+}
+
+/* DASHBOARD LINKS */
+a {
+    text-decoration: none;
+    margin: 10px;
+    padding: 10px 15px;
+    background: #2ecc71;
+    color: white;
+    border-radius: 5px;
+}
+
+a:hover {
+    background: #27ae60;
+}
+
+/* TABLE */
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+table th, table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+table th {
+    background: #3498db;
+    color: white;
+}
